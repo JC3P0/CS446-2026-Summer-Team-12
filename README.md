@@ -4,7 +4,7 @@ CS 446 - Cloud Computing, Summer 2026, Team 12
 
 - Joshua Clemens
 - Nur Zein
-- 
+- Falom Beraki
 
 A small Flask app for browsing paintings - a homepage grid and a detail page per painting (title, artist, year, description, image). Deployed on AWS using Elastic Beanstalk, DynamoDB, and S3.
 
